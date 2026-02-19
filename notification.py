@@ -5,9 +5,9 @@ from datetime import datetime
 def send_email(case_id):
 
     # 🔹 STEP 1: ENTER YOUR REAL DETAILS HERE
-    sender_email = "pmezhilarasan7@gmail.com"          # ← PUT YOUR REAL EMAIL
-    receiver_email = "ezhilpm3@gmail.com"    # ← PUT POLICE EMAIL OR YOUR SECOND EMAIL
-    app_password = "ajmmwtgyciqhfnli"    # ← PUT GMAIL APP PASSWORD HERE
+   sender_email  = "sender@gmail.com"          # ← PUT YOUR REAL EMAIL
+    receiver_email = "receiver@gmail.com"    # ← PUT POLICE EMAIL OR YOUR SECOND EMAIL
+    app_password = "YOUR_APP_PASSWORD"    # ← PUT GMAIL APP PASSWORD HERE
 
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
